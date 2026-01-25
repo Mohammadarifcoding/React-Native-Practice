@@ -30,6 +30,15 @@
     },
     "plugins": [
       "expo-router",
+[
+        "expo-localization",
+        {
+          "supportedLocales": {
+            "ios": ["en", "ja"],
+            "android": ["en", "ja"]
+          }
+        }
+      ],
       [
         "expo-splash-screen",
         {
@@ -48,12 +57,16 @@
           "locationAlwaysAndWhenInUsePermission": "Allow Jabo Kothay to use your location."
         }
       ],
-      "expo-font"
+      "expo-font",
+      "expo-secure-store",
+      "expo-localization",
+      
     ],
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
     },
+
     "extra": {
       "router": {},
       "eas": {

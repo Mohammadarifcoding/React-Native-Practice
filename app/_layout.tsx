@@ -6,23 +6,18 @@
     Assigned to: Nafis
 */
 
-"use client";
+'use client';
 
-// import { clearStorage } from "@/utils/clearStorage";
-import { Stack } from "expo-router";
+import { Stack } from 'expo-router';
 // import { useEffect } from "react";
-import "../global.css";
+import '../global.css';
 
 export default function RootLayout() {
   // Uncomment this to clear storage on every app launch (dev only!)
-  // useEffect(() => {
-  //   if (__DEV__) {
-  //     clearStorage();
-  //   }
-  // }, []);
+
   return (
-        <Stack screenOptions={{ headerShown: false }}>
-      <Stack.Screen name="(screens)/MeditationsPage" />
+    <Stack>
+      <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
     </Stack>
   );
 }
