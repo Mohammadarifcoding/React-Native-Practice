@@ -6,7 +6,13 @@ import { View } from 'react-native';
  * @param {number} progress - a value between 0 and 1 to indicate the progress
  * @returns {JSX.Element} a progress bar element
  */
-const ProgressBar = ({ progress = 0.3 }) => {
+const ProgressBar = ({
+  progress = 0.3,
+  backgroundColor = '#5F33E1',
+}: {
+  progress?: number;
+  backgroundColor?: string;
+}) => {
   return (
     <View
       style={{
@@ -21,7 +27,7 @@ const ProgressBar = ({ progress = 0.3 }) => {
         style={{
           height: '100%',
           width: `${progress * 100}%`, // 0 → 1
-          backgroundColor: '#5F33E1',
+          backgroundColor: backgroundColor,
           borderRadius: 10,
         }}
       />

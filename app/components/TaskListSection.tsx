@@ -1,8 +1,6 @@
-import Entypo from '@expo/vector-icons/Entypo';
 import React from 'react';
 import { Text, View } from 'react-native';
-import { s } from 'react-native-size-matters';
-import ProgressBar from './ProgressBar';
+import TaskCardList from './TaskCardList';
 
 const TaskListSection = ({ taskType = 'In Progress', taskCount = 6 }) => {
   return (
@@ -18,23 +16,7 @@ const TaskListSection = ({ taskType = 'In Progress', taskCount = 6 }) => {
           {taskCount}
         </Text>
       </View>
-      <View className="bg-[#E7F3FF] p-6 rounded-xl w-[280px] ">
-        <View className="bg-[#FFE4F2] p-2 rounded-xl absolute right-3 top-3">
-          <Entypo name="briefcase" size={20} color="#F478B8" />
-        </View>
-        <Text className="text-[#6E6A7C] font-medium ">Office Project</Text>
-        <Text
-          className="text-2xl font-medium "
-          style={{
-            marginTop: s(15),
-            marginBottom: s(15),
-          }}
-        >
-          Grocery shopping app design
-        </Text>
-
-        <ProgressBar />
-      </View>
+      <TaskCardList />
     </View>
   );
 };

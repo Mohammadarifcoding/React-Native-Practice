@@ -10,15 +10,35 @@
 
 import { Stack } from 'expo-router';
 // import { useEffect } from "react";
+import { PortalProvider } from '@gorhom/portal';
+import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import '../global.css';
 
 export default function RootLayout() {
   // Uncomment this to clear storage on every app launch (dev only!)
 
   return (
-    <Stack>
-      <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-    </Stack>
+    <GestureHandlerRootView style={{ flex: 1 }}>
+      <PortalProvider>
+        <Stack
+          screenOptions={{
+            headerShown: false,
+            animation: 'slide_from_right', // or 'fade', 'slide_from_bottom'
+            contentStyle: { backgroundColor: 'white' },
+          }}
+        >
+          <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+          <Stack.Screen
+            name="(screens)/AddTaskScreeen"
+            options={{
+              headerShown: false,
+              presentation: 'card',
+              animation: 'slide_from_right',
+            }}
+          />
+        </Stack>
+      </PortalProvider>
+    </GestureHandlerRootView>
   );
 }
 

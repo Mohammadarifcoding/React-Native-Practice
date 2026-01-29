@@ -1,7 +1,7 @@
-import Ionicons from '@expo/vector-icons/Ionicons';
 import React, { Component } from 'react';
-import { Image, Text, TouchableOpacity, View } from 'react-native';
+import { Image, Text, View } from 'react-native';
 import { s } from 'react-native-size-matters';
+import NotificationStatus from './NotificationStatus';
 
 export default class UserHeader extends Component {
   render() {
@@ -26,18 +26,7 @@ export default class UserHeader extends Component {
               <Text className="text-2xl font-semibold">Mohammad Arif</Text>
             </View>
           </View>
-          <TouchableOpacity className="relative">
-            <View
-              className="absolute right-1 z-10"
-              style={{
-                width: 9,
-                height: 9,
-                borderRadius: 4,
-                backgroundColor: '#5F33E1',
-              }}
-            />
-            <Ionicons name="notifications" size={28} color="black" />
-          </TouchableOpacity>
+          <NotificationStatus />
         </View>
       </View>
     );
