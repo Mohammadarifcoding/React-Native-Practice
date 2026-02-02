@@ -8,7 +8,7 @@ import ProgressBar from './ProgressBar';
 const TaskCard = ({ data }: { data: Task }) => {
   const getTypeName = (type) => {
     switch (type) {
-      case 'office':
+      case 'work':
         return 'Office Project';
       case 'personal':
         return 'Personal Project';
@@ -25,8 +25,9 @@ const TaskCard = ({ data }: { data: Task }) => {
     <View
       style={{
         backgroundColor: getTheme(data.type)?.theme,
+        borderRadius: s(8),
       }}
-      className="p-6 rounded-2xl w-[280px] flex flex-col justify-between" // ⚡ key change
+      className="p-6 rounded-2xl w-[280px] flex flex-col justify-between"
     >
       {/* Top icon */}
       <View className="bg-[#FFE4F2] p-2 rounded-xl absolute right-4 top-4">

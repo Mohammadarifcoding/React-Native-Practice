@@ -10,6 +10,14 @@ export default function CustomTextArea({
   maxLength = 500,
   showCounter = true,
   ...props
+}: {
+  label: string;
+  placeholder: string;
+  value: string;
+  onChangeText: (text: string) => void;
+  numberOfLines?: number;
+  maxLength?: number;
+  showCounter?: boolean;
 }) {
   return (
     <View

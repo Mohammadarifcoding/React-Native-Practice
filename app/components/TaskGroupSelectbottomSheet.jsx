@@ -6,8 +6,8 @@ import { Check, ChevronDown, Layers } from 'lucide-react-native';
 import React, { useCallback, useMemo, useRef, useState } from 'react';
 import { Text, TouchableOpacity, View } from 'react-native';
 
-export default function TaskGroupSelectBottomSheet() {
-  const [selectedValue, setSelectedValue] = useState('work');
+export default function TaskGroupSelectBottomSheet({selectedValue, setSelectedValue}) {
+
   const bottomSheetRef = useRef(null);
 
   const snapPoints = useMemo(() => ['50%'], []);

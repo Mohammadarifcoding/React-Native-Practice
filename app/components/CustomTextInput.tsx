@@ -7,6 +7,11 @@ export default function CustomTextInput({
   value,
   onChangeText,
   ...props
+}: {
+  label: string;
+  placeholder: string;
+  value: string;
+  onChangeText: (text: string) => void;
 }) {
   return (
     <View

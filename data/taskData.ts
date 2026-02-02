@@ -2,7 +2,7 @@ interface Task {
   id: string;
   title: string;
   description: string;
-  type: 'office' | 'personal' | 'study';
+  type: 'work' | 'personal' | 'study';
   status: 'todo' | 'in-progress' | 'done';
   deadline: string;
   progress: number;
@@ -13,7 +13,7 @@ export const tasks: Task[] = [
     id: '1',
     title: 'Finish API integration',
     description: 'Integrate authentication and task APIs',
-    type: 'office',
+    type: 'work',
     status: 'in-progress',
     deadline: '2026-02-01',
     progress: 45,
@@ -49,7 +49,7 @@ export const tasks: Task[] = [
     id: '5',
     title: 'Plan team meeting',
     description: 'Prepare agenda and slides',
-    type: 'office',
+    type: 'work',
     status: 'todo',
     deadline: '2026-01-30',
     progress: 60,
@@ -58,7 +58,7 @@ export const tasks: Task[] = [
 
 const TaskTheme = [
   {
-    name: 'office',
+    name: 'work',
     theme: '#E7F3FF',
     text: '#0087FF',
   },

@@ -10,6 +10,13 @@ export default function CustomDateInput({
   mode = 'date',
   minimumDate,
   maximumDate,
+}: {
+  label?: string;
+  value?: Date;
+  onChange?: (date: Date) => void;
+  mode?: 'date' | 'time';
+  minimumDate?: Date;
+  maximumDate?: Date;
 }) {
   const [show, setShow] = useState(false);
   const [date, setDate] = useState(value || new Date());
